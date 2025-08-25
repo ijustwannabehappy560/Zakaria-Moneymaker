@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="si">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prédicteur IA – Dépôt</title>
+  <title>ඉන්ධන AI – තැන්පතුව</title>
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
   <style>
     .console-box {
@@ -36,99 +36,94 @@
 </head>
 <body class="bg-gray-900 text-white font-sans">
   <div id="loading" class="loading-screen">
-    <p>Chargement... Bi deukk ci sa expérience, gën nañu ko déf.</p>
+    <p>පූරණය වෙමින්... ඔබගේ අත්දැකීම සකස් කරමින් සිටිමු.</p>
   </div>
   <div id="mainContent" class="hidden-screen">
     <header class="w-full bg-gray-800 p-4 flex justify-between items-center">
-      <h1 class="text-xl font-bold text-green-400">1xBet IA Prédicteur</h1>
+      <h1 class="text-xl font-bold text-green-400">1xBet AI අනාවැකිය</h1>
       <nav class="space-x-4">
-        <a href="#how" class="hover:text-green-400">Naka la liggéey</a>
-        <a href="#games" class="hover:text-green-400">Jeux</a>
-        <a href="#start" class="hover:text-green-400">Tàmbali</a>
+        <a href="#how" class="hover:text-green-400">කෙසේද?</a>
+        <a href="#games" class="hover:text-green-400">ක්‍රීඩා</a>
+        <a href="#start" class="hover:text-green-400">ඇරඹීම</a>
       </nav>
     </header>
     <section class="min-h-screen flex flex-col items-center justify-center px-4 text-center">
       <h2 class="text-3xl md:text-5xl font-bold mb-6">
-        Jëlal xaalis dëgg ci prédictions IA bu Jeux
+        AI අනාවැකියෙන් සැබෑ මුදල් ගන්න
       </h2>
       <div class="mb-4 text-lg font-semibold text-yellow-300">
-        👋 Asalaamaleekum, dalal jàmm ci service officiel bu <span class="text-green-400">Zakaria</span> !
+        👋 ආයුබෝවන්! මෙය <span class="text-green-400">Zakaria</span> ගේ නිල සේවාවයි !
       </div>
       <p class="max-w-xl mb-8 text-gray-300">
-        Bokkal ak milyoon yu jëm ci sunu IA bu am solo ci Aviator, Mines ak Penalty. 98% précision, signaux ci temps réel ak retrait yu gaaw !
+        Aviator, Mines, Penalty සමඟ අපගේ AI සමඟ දිනන සියලූ දෙනාගෙන් එක්වන්න. 98% නිරවද්‍යතාව, සජීවී අනාවැකිය, තැන්පතු සහ ආපසු ගෙවීම් මොහොතකින්!
       </p>
-      <!-- ID input for connection -->
-      <input id="userId" type="text" placeholder="Dugal sa identifiant 1xBet" class="bg-gray-700 text-white p-3 rounded-md mb-4" />
-      <button id="connectButton" class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-6 rounded-xl text-lg transition">Jokkoo ak compte</button>
-      <!-- Success message -->
+      <input id="userId" type="text" placeholder="ඔබගේ 1xBet හැඳුනුම ඇතුලත් කරන්න" class="bg-gray-700 text-white p-3 rounded-md mb-4" />
+      <button id="connectButton" class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-6 rounded-xl text-lg transition">ගිණුම සම්බන්ධ කරන්න</button>
       <div id="connectionSuccess" class="hidden text-green-400 font-bold mt-6">
-        <p>ID bu compte : <span id="accountIdDisplay">1234567890</span> jokkoo na ak jàmm !</p>
-        <p>Statut : Actif | 100% précision ci prédictions | Algorithmes IA analysés</p>
-        <button id="getSignalButton" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-xl text-lg transition mt-4">Jël signal</button>
+        <p>ගිණුම් ID : <span id="accountIdDisplay">1234567890</span> සාර්ථකව සම්බන්ධ විය !</p>
+        <p>තත්ත්වය : සක්‍රීය | 100% නිරවද්‍ය අනාවැකිය | AI විශ්ලේෂණය කර ඇත</p>
+        <button id="getSignalButton" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-xl text-lg transition mt-4">සංඥාව ලබාගන්න</button>
       </div>
-      <!-- Error message for deposit + PROMOCODE block -->
       <div id="errorBox" class="hidden bg-red-600 p-6 rounded-xl max-w-md mx-auto mt-6">
-        <h2 class="text-xl font-bold mb-2">⚠️ Dépôt kenn gisul</h2>
-        <p class="mb-4">Xaalis ci sa compte nekkul. Joxal benn dépôt bu <strong>1650 LKR</strong> ngir ubbi accès ci signaux te tàmbali jotal xaalis !</p>
+        <h2 class="text-xl font-bold mb-2">⚠️ තැන්පතුව හමු නොවීය</h2>
+        <p class="mb-4">ඔබගේ ශේෂය හිස් බව පෙනේ. <strong>1650 LKR</strong> ක තැන්පතුවක් කර, සංඥා සක්‍රීය කර, ජයගැනීම ආරම්භ කරන්න!</p>
         <a href="https://reffpa.com/L?tag=d_4628653m_97c__[]general[]_d173877_l213928_adaptive_banner&site=4628653&ad=97&r=registration" target="_blank" id="depositButton" class="inline-block bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-4 rounded-lg transition">
-          Def dépôt ci 1xBet
+          1xBet මත තැන්පතු කරන්න
         </a>
-        <!-- Promo code reminder -->
         <div class="mt-6 bg-red-800 text-white p-4 rounded-lg font-bold text-center">
-          <div class="mb-1 text-lg">Sa code promo : <span class="bg-black p-1 rounded text-green-400">AZE778</span></div>
-<div Bul ko ci bopp, dugal sa inscription <span class="underline">benn rekk</span> ak code promo bii ngir am accès ci fonctionnalités yépp&nbsp;!</div>
+          <div class="mb-1 text-lg">ඔබගේ ප්‍රවර්ධන කේතය : <span class="bg-black p-1 rounded text-green-400">AZE778</span></div>
+          <div>මෙම කේතය සමඟ පමණක් ලියාපදිංචි වීමට අමතක නොකරන්න, සියලුම විශේෂාංග ලබාගැනීමට!</div>
         </div>
       </div>
     </section>
-    <!-- Winners section -->
     <section class="bg-gray-800 py-12 px-6 text-center">
-      <h3 class="text-2xl font-bold text-green-400 mb-6">Gëstuwaay yu njëkk (LKR)</h3>
+      <h3 class="text-2xl font-bold text-green-400 mb-6">අද දිනාගත් අය (LKR)</h3>
       <div class="grid md:grid-cols-2 gap-4 text-left max-w-4xl mx-auto text-sm text-green-300">
-        <p>👤 Identifiant utilisateur : 1218473422 – 275 328 LKR</p>
-        <p>👤 Identifiant utilisateur : 9912384741 – 221 900 LKR</p>
-        <p>👤 Identifiant utilisateur : 3099234822 – 184 120 LKR</p>
-        <p>👤 Identifiant utilisateur : 1187339121 – 150 000 LKR</p>
-        <p>👤 Identifiant utilisateur : 4412900113 – 132 850 LKR</p>
-        <p>👤 Identifiant utilisateur : 8283721091 – 128 440 LKR</p>
-        <p>👤 Identifiant utilisateur : 7751937742 – 100 705 LKR</p>
-        <p>👤 Identifiant utilisateur : 5554921811 – 98 330 LKR</p>
-        <p>👤 Identifiant utilisateur : 1983238742 – 85 000 LKR</p>
-        <p>👤 Identifiant utilisateur : 3377749301 – 79 210 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 1218473422 – 275 328 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 9912384741 – 221 900 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 3099234822 – 184 120 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 1187339121 – 150 000 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 4412900113 – 132 850 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 8283721091 – 128 440 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 7751937742 – 100 705 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 5554921811 – 98 330 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 1983238742 – 85 000 LKR</p>
+        <p>👤 පරිශීලක හැඳුනුම : 3377749301 – 79 210 LKR</p>
       </div>
     </section>
     <section id="games" class="bg-gray-800 py-12 px-6 text-center">
-      <h3 class="text-2xl font-bold text-green-400 mb-6">Jeux bu ñu may</h3>
+      <h3 class="text-2xl font-bold text-green-400 mb-6">සහාය දක්වන ක්‍රීඩා</h3>
       <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
         <div class="bg-gray-700 p-6 rounded-xl shadow-lg">
           <h4 class="text-xl font-bold mb-2">🎮 Aviator</h4>
-          <p class="text-gray-300">Xam kanam la avion dina génn ! Sunu IA dafay xool tendances ci temps réel.</p>
+          <p class="text-gray-300">ගුවන්යානය ගිය පසු ඉවත් වීමට කලින් සොයාගන්න! අපගේ AI සජීවී රටා හඳුනාගනී.</p>
         </div>
         <div class="bg-gray-700 p-6 rounded-xl shadow-lg">
           <h4 class="text-xl font-bold mb-2">💣 Mines</h4>
-          <p class="text-gray-300">Rëcc bomb yi, jël xaalis. Sunu system dafay jàngal yoon bu am risiko tuuti ngir am profit bu gën.</p>
+          <p class="text-gray-300">බෝම්බ වලින් වැළකී, ජයගන්න. අපගේ පද්ධතිය අවම අවදානමකින් මාර්ග සොයාගනී.</p>
         </div>
         <div class="bg-gray-700 p-6 rounded-xl shadow-lg">
           <h4 class="text-xl font-bold mb-2">🥅 Penalty</h4>
-          <p class="text-gray-300">Xam fu nga duul walla fu nga baat. Sunu prédictions ci done yi dina jox la ndam.</p>
+          <p class="text-gray-300">වෙඩිමරන්න හෝ ගොල්කීපර් අල්ලාගන්න ස්ථානය දැනගන්න. දත්ත මත පදනම් වූ අනාවැකියෙන් දිනන්න.</p>
         </div>
       </div>
     </section>
     <section id="how" class="bg-gray-900 py-12 px-6 text-center">
-      <h3 class="text-2xl font-bold text-green-400 mb-6">Naka la liggéey</h3>
+      <h3 class="text-2xl font-bold text-green-400 mb-6">කෙසේද?</h3>
       <div class="max-w-3xl mx-auto space-y-4 text-gray-300">
-        <p>📡 Sunu IA dafay jàngal done ci temps réel ak historique bu jeux 24/7.</p>
-        <p>💡 Dafay jël patterns yi jox gains yu dogal.</p>
-        <p>📲 Nga jot signaux bu am solo ci temps réel — ci sa appareil.</p>
+        <p>📡 අපගේ AI සජීවී දත්ත සහ ක්‍රීඩා ඉතිහාසය 24/7 විශ්ලේෂණය කරයි.</p>
+        <p>💡 එය නිතරම ජයගැනීමේ රටා හඳුනාගනී.</p>
+        <p>📲 ඔබට විශ්වාසනීය සංඥා සජීවීව ලැබේ — ඔබගේ උපාංගයටම.</p>
       </div>
     </section>
     <section class="bg-black py-12 px-6 text-center">
-      <h3 class="text-xl font-bold text-green-400 mb-4">[ Console – Journal de surveillance ]</h3>
+      <h3 class="text-xl font-bold text-green-400 mb-4">[ Console – නිරීක්ෂණ සටහන ]</h3>
       <div class="console-box max-w-3xl mx-auto text-left" id="console">
-        <p>[INFO] Service bu prédiction am solo ✅</p>
+        <p>[INFO] අනාවැකි සේවය සක්‍රීය ✅</p>
       </div>
     </section>
     <footer class="text-center text-gray-500 text-sm py-6">
-      © 2025 IA Prédicteur. Du ci 1xBet. Jëfandikoo ci masla.
+      © 2025 AI Prédicteur. 1xBet සමඟ සම්බන්ධ නැත. වගකීමෙන් භාවිත කරන්න.
     </footer>
   </div>
   <script>
